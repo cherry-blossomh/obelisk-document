@@ -373,6 +373,5 @@ report.violations.forEach { violation ->
 
 ## 下一步
 
-- [文档生成](../documentation/) - 学习如何生成模块架构文档
 - [事件处理](../events/) - 学习如何使用事件驱动架构
 - [基础概念](../fundamentals/) - 了解 Spring Modulith 的核心概念

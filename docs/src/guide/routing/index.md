@@ -54,4 +54,4 @@ guide/getting-started.md  -->  /guide/getting-started.html
 
 ## 动态路由
 
-VitePress 支持动态路由生成，这在构建数据驱动的站点时非常有用。详见 [动态路由](./dynamic-routes.md)。
+VitePress 支持动态路由生成，这在构建数据驱动的站点时非常有用。

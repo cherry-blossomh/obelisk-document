@@ -136,4 +136,4 @@ const { page, frontmatter } = useData()
 
 ## SSR 兼容性
 
-自定义主题需要保证 SSR 兼容，参见 [SSR 兼容性](../ssr-compat.md)。
+自定义主题需要保证 SSR 兼容。

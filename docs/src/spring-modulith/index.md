@@ -6,55 +6,55 @@
 
 ### 核心概念与快速入门
 
-- [快速开始指南](./getting-started/quick-start.md) - 项目搭建与基础配置
-- [核心概念与架构](./fundamentals/core-concepts.md) - 模块化单体架构原理
+- [快速开始指南](./01-快速开始指南.md) - 项目搭建与基础配置
+- [核心概念与架构](./02-核心概念与架构.md) - 模块化单体架构原理
 
 ### 模块管理
 
-- [模块定义与配置](./fundamentals/module-definition.md) - @ApplicationModule 注解详解
-- [模块依赖管理](./fundamentals/dependency-management.md) - allowedDependencies 使用
-- [模块结构验证](./verification/module-verification.md) - 架构规则与静态分析
+- [模块定义与配置](./03-模块定义与配置.md) - @ApplicationModule 注解详解
+- [模块依赖管理](./04-模块依赖管理.md) - allowedDependencies 使用
+- [模块结构验证](./05-模块结构验证.md) - 架构规则与静态分析
 
 ### 事件驱动架构
 
-- [事件发布与消费](./events/event-publishing.md) - ApplicationEvent 机制
-- [事务事件监听器](./events/transactional-events.md) - @TransactionalEventListener
-- [异步事件处理](./events/async-events.md) - @Async 事件机制
+- [事件发布与消费](./06-事件发布与消费.md) - ApplicationEvent 机制
+- [事务事件监听器](./07-事务事件监听器.md) - @TransactionalEventListener
+- [异步事件处理](./08-异步事件处理.md) - @Async 事件机制
 
 ### 测试支持
 
-- [模块集成测试](./testing/module-testing.md) - @ApplicationModuleTest
-- [事件测试](./testing/event-testing.md) - PublishedEvents 与 Scenario
-- [时间机器](./testing/time-machine.md) - TimeMachine 时间控制
+- [模块集成测试](./09-模块集成测试.md) - @ApplicationModuleTest
+- [事件测试](./10-事件测试.md) - PublishedEvents 与 Scenario
+- [时间机器](./11-时间机器.md) - TimeMachine 时间控制
 
 ### 发件箱模式
 
-- [发件箱模式基础](./outbox/outbox-basics.md) - Event Externalization
-- [Kafka 集成](./outbox/kafka-integration.md) - Kafka 事件外部化
-- [JDBC 集成](./outbox/jdbc-integration.md) - JDBC 事件外部化
+- [发件箱模式基础](./12-发件箱模式基础.md) - Event Externalization
+- [Kafka 集成](./13-Kafka集成.md) - Kafka 事件外部化
+- [JDBC 集成](./14-JDBC集成.md) - JDBC 事件外部化
 
 ### 运行时观测
 
-- [Actuator 集成](./observability/actuator.md) - 模块交互监控
-- [Micrometer 指标](./observability/micrometer.md) - 性能指标收集
-- [日志与追踪](./observability/logging-tracing.md) - 分布式追踪支持
+- [Actuator 集成](./15-Actuator集成.md) - 模块交互监控
+- [Micrometer 指标](./16-Micrometer指标.md) - 性能指标收集
+- [日志与追踪](./17-日志与追踪.md) - 分布式追踪支持
 
 ### 高级特性
 
-- [自定义模块排列](./advanced/custom-arrangement.md) - ModuleArrangement 自定义
-- [条件模块加载](./advanced/conditional-loading.md) - 条件化模块启动
-- [动态模块配置](./advanced/dynamic-config.md) - 运行时配置
+- [自定义模块排列](./18-自定义模块排列.md) - ModuleArrangement 自定义
+- [条件模块加载](./19-条件模块加载.md) - 条件化模块启动
+- [动态模块配置](./20-动态模块配置.md) - 运行时配置
 
 ### 生产环境
 
-- [生产环境部署](./production/deployment.md) - 部署最佳实践
-- [监控与告警](./production/monitoring.md) - 生产监控配置
-- [性能优化](./production/performance.md) - 性能调优指南
+- [生产环境部署](./21-生产环境部署.md) - 部署最佳实践
+- [监控与告警](./22-监控与告警.md) - 生产监控配置
+- [性能优化](./23-性能优化.md) - 性能调优指南
 
 ### 迁移指南
 
-- [从2.0迁移到2.1](./migration/migration-2.0-to-2.1.md) - 迁移注意事项
-- [从传统架构迁移](./migration/migration-legacy.md) - 遗留系统迁移
+- [从2.0迁移到2.1](./24-从2.0迁移到2.1.md) - 迁移注意事项
+- [从传统架构迁移](./25-从传统架构迁移.md) - 遗留系统迁移
 
 ## 版本信息
 

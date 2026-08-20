@@ -10,7 +10,6 @@ VitePress v2.0.0-alpha.19 的 API 参考文档。
 - [useData](./runtime-api.md) - 访问站点配置数据
 
 ### 构建时 API
-- [createContentLoader](./build-api.md) - 内容加载器辅助函数
 - [数据加载](../guide/data-loading.md) - 构建时数据加载系统
 
 ## 组件 API
@@ -23,12 +22,12 @@ VitePress v2.0.0-alpha.19 的 API 参考文档。
 ## 类型定义
 
 ### 核心类型
-- [Theme](./types.md) - 主题接口定义
-- [SiteConfig](./types.md) - 站点配置类型
-- [ThemeConfig](./types.md) - 主题配置类型
+- 主题接口定义
+- 站点配置类型
+- 主题配置类型
 
 ## 工具函数
 
 ### 辅助函数
-- [withBase](./utils.md) - 处理基础路径
-- [defineClientComponent](./utils.md) - 定义客户端组件
+- 处理基础路径
+- 定义客户端组件

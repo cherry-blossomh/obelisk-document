@@ -18,7 +18,7 @@ VitePress 附带一个专为技术文档设计的默认主题。许多知名项�
 - [Vue.js 官方文档](https://cn.vuejs.org/)
 
 ### 博客和营销网站
-VitePress 支持 [完全的自定义主题](../custom-theme.md)，具有标准 Vite + Vue 应用程序的开发体验：
+VitePress 支持完全的自定义主题，具有标准 Vite + Vue 应用程序的开发体验：
 - 基于数据加载生成内容
 - 动态路由生成
 - 丰富的 Vite 插件生态
