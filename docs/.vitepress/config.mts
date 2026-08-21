@@ -40,8 +40,34 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: '首页', link: '/' },
-      { text: '使用指南', link: '/guide/' },
-      { text: 'Spring Modulith', link: '/spring-modulith/' },
+      { 
+        text: '使用指南', 
+        items: [
+          { text: '指南概览', link: '/guide/' },
+          { text: 'VitePress 简介', link: '/guide/what-is-vitepress' },
+          { text: '快速开始', link: '/guide/getting-started' },
+          { text: '路由', link: '/guide/routing/' },
+          { text: 'Markdown 扩展', link: '/guide/markdown/' },
+          { text: 'Vue 集成', link: '/guide/using-vue' },
+          { text: '资源处理', link: '/guide/asset-handling' },
+          { text: '数据加载', link: '/guide/data-loading' },
+          { text: 'SSR 兼容性', link: '/guide/ssr-compat' },
+          { text: '自定义主题', link: '/guide/custom-theme' },
+          { text: '扩展主题', link: '/guide/extending-default-theme' },
+          { text: '部署', link: '/guide/deploy' }
+        ]
+      },
+      { 
+        text: 'Spring Modulith', 
+        items: [
+          { text: '教程概览', link: '/spring-modulith/' },
+          { text: '快速开始', link: '/spring-modulith/getting-started/' },
+          { text: '基础概念', link: '/spring-modulith/fundamentals/' },
+          { text: '事件机制', link: '/spring-modulith/events/' },
+          { text: '测试验证', link: '/spring-modulith/testing/' },
+          { text: '结构验证', link: '/spring-modulith/verification/' }
+        ]
+      },
       { text: 'API 参考', link: '/api/' },
       { text: '组件文档', link: '/components/' },
       { text: '示例', link: '/examples/' }
