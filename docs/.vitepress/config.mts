@@ -11,15 +11,31 @@ export default defineConfig({
   title: "Obelisk Document",
   description: "Obelisk 技术文档系统",
   
-  // 最后更新时间 - 顶层配置
-  lastUpdated: true,
-  
   // 语言设置
   lang: 'zh-CN',
   
   themeConfig: {
     // Logo 配置 - 显示在导航栏左侧
     logo: { src: '/obelisk-logo.svg', width: 24, height: 24 },
+    
+    // 最后更新时间中文化配置
+    lastUpdated: {
+      text: '最后更新',
+      formatOptions: {
+        dateStyle: 'short',
+        timeStyle: 'short'
+      }
+    },
+    
+    // 返回顶部按钮中文化
+    returnToTopLabel: '返回顶部',
+    
+    // 其他中文化配置
+    langMenuLabel: '多语言',
+    sidebarMenuLabel: '菜单',
+    darkModeSwitchLabel: '主题',
+    lightModeSwitchTitle: '切换到浅色模式',
+    darkModeSwitchTitle: '切换到深色模式',
     
     // https://vitepress.dev/reference/default-theme-config
     nav: [
@@ -30,9 +46,6 @@ export default defineConfig({
       { text: '组件文档', link: '/components/' },
       { text: '示例', link: '/examples/' }
     ],
-
-    // 返回顶部按钮
-    returnToTop: true,
 
     // 目录标题中文化
     outline: {
@@ -152,36 +165,8 @@ export default defineConfig({
           items: [
             { text: '基础概念', link: '/spring-modulith/fundamentals/' }
           ]
-        },
-        {
-          text: '快速开始',
-          items: [
-            { text: '快速开始', link: '/spring-modulith/getting-started/' }
-          ]
-        },
-        {
-          text: '事件处理',
-          items: [
-            { text: '事件处理', link: '/spring-modulith/events/' }
-          ]
-        },
-        {
-          text: '模块测试',
-          items: [
-            { text: '模块测试', link: '/spring-modulith/testing/' }
-          ]
-        },
-        {
-          text: '结构验证',
-          items: [
-            { text: '结构验证', link: '/spring-modulith/verification/' }
-          ]
         }
       ]
-    },
-
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/cherry-blossomh/obelisk-document' }
-    ]
+    }
   }
 })
