@@ -18,6 +18,9 @@ export default defineConfig({
   lang: 'zh-CN',
   
   themeConfig: {
+    // Logo 配置 - 显示在导航栏左侧
+    logo: { src: '/obelisk-logo.svg', width: 24, height: 24 },
+    
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: '首页', link: '/' },
