@@ -5,6 +5,9 @@ export default defineConfig({
   // 源目录配置 - 指向 src 目录
   srcDir: 'src',
   
+  // GitHub Pages 项目页面部署的 base 配置
+  base: '/obelisk-document/',
+  
   title: "Obelisk Document",
   description: "Obelisk 技术文档系统",
   
@@ -41,7 +44,7 @@ export default defineConfig({
 
     // 编辑链接
     editLink: {
-      pattern: 'https://github.com/your-username/your-repo/edit/main/docs/:path',
+      pattern: 'https://github.com/cherry-blossomh/obelisk-document/edit/main/docs/:path',
       text: '在 GitHub 上编辑此页'
     },
 
@@ -175,7 +178,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/cherry-blossomh/obelisk-document' }
     ]
   }
 })
